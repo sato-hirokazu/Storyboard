@@ -1,4 +1,4 @@
-FROM php:8.5.0-fpm
+FROM php:8.6.1-fpm
 COPY php.ini /usr/local/etc/php/
 
 # install composer
